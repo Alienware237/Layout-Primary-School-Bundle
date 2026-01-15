@@ -1,0 +1,44 @@
+{
+    "name": "pda/layout-primary-school",
+    "description": "Contao Layout",
+    "type": "contao-bundle",
+    "license": "proprietary",
+    "require": {
+        "contao/core-bundle": "^5.4",
+        "menatwork/contao-multicolumnwizard-bundle": "^3.6"
+    },
+    "require-dev": {
+        "contao/manager-plugin": "^2.0"
+    },
+    "conflict": {
+        "contao/core": "*",
+        "contao/manager-plugin": "<2.0 || >=3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pda\\SchoolBundle\\Primary\\LayoutPrimarySchoolBundle\\": "src/"
+        },
+        "exclude-from-classmap": [
+            "contao/config/",
+            "contao/dca/",
+            "contao/languages/",
+            "contao/templates/"
+        ]
+    },
+    "authors": [
+        {
+            "name": "Kevin Piam",
+            "email": "kevinpiam3@yahoo.com"
+        }
+    ],
+    "extra": {
+        "contao-manager-plugin": "Pda\\SchoolBundle\\Primary\\LayoutPrimarySchoolBundle\\ContaoManager\\Plugin"
+    },
+    "config": {
+        "allow-plugins": {
+            "contao-components/installer": true,
+            "php-http/discovery": true,
+            "contao/manager-plugin": true
+        }
+    }
+}

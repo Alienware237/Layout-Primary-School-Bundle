@@ -1,0 +1,6 @@
+framework:
+  mailer:
+    dsn: '%env(MAILER_DSN)%'
+
+    transports:
+      PIAMDA.: '%env(MAILER_DSN)%'

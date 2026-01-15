@@ -1,0 +1,22 @@
+{# templates/frontend/ViewCards/SecondViewCard/second_card_view_module.html.twig #}
+
+<div class="col-md-6 col-lg-6 col-xl-4 wow fadeIn" data-wow-delay="{{ delay|default('0.1s') }}">
+    <div class="program-item rounded">
+        <div class="program-img position-relative">
+            <div class="overflow-hidden img-border-radius">
+                <img src="{{ image }}" class="img-fluid w-100" alt="Image">
+            </div>
+        </div>
+        <div class="program-text bg-white px-4 pb-3">
+            <div class="program-text-inner">
+                <a href="#" class="h4">{{ title }}</a>
+                <p class="mt-3 mb-0">{{ description|raw }}</p>
+            </div>
+        </div>
+        <div class="d-flex justify-content-between px-4 py-2 bg-primary rounded-bottom">
+            <small class="text-white"><i class="fas fa-wheelchair me-1"></i> {{ info1 }}</small>
+            <small class="text-white"><i class="fas fa-book me-1"></i> {{ info2 }}</small>
+            <small class="text-white"><i class="fas fa-clock me-1"></i> {{ info3 }}</small>
+        </div>
+    </div>
+</div>

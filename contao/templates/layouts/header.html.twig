@@ -1,0 +1,19 @@
+{# templates/layout/header.html.twig #}
+<div class="container-fluid border-bottom bg-light wow fadeIn" data-wow-delay="0.1s">
+    {{ insert_module('mod_topbar') }}
+    <div class="container px-0">
+        <nav class="navbar navbar-light navbar-expand-xl py-3">
+            {{ insert_module('mod_logo') }}
+            <button class="navbar-toggler py-2 px-3" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <span class="fa fa-bars text-primary"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                {{ insert_module('nav_main') }}
+                {{ insert_module('mod_phonebox') }}
+                <button class="btn-search btn btn-primary btn-md-square rounded-circle" data-bs-toggle="modal" data-bs-target="#searchModal">
+                    <i class="fas fa-search text-white"></i>
+                </button>
+            </div>
+        </nav>
+    </div>
+</div>

@@ -1,0 +1,21 @@
+{# templates/navigation/nav_main.html.twig #}
+<div class="navbar-nav mx-auto">
+    {% for item in items %}
+        {% if item.subitems %}
+            <div class="nav-item dropdown">
+                <a href="{{ item.href }}" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                    {{ item.link }}
+                </a>
+                <div class="dropdown-menu m-0 bg-secondary rounded-0">
+                    {% for sub in item.subitems %}
+                        <a href="{{ sub.href }}" class="dropdown-item">{{ sub.link }}</a>
+                    {% endfor %}
+                </div>
+            </div>
+        {% else %}
+            <a href="{{ item.href }}" class="nav-item nav-link{% if item.isActive %} active{% endif %}">
+                {{ item.link }}
+            </a>
+        {% endif %}
+    {% endfor %}
+</div>

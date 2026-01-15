@@ -1,0 +1,13 @@
+/**
+public/backend/styles/vCard.css
+ */
+a.header_vcard_generate {
+    background-image: url('../files/icons/vCard_logo.svg');
+    padding: 3px 0 3px 27px;
+    background-position: left center;
+    background-repeat: no-repeat;
+    margin-left: 15px;
+}
+
+
+
